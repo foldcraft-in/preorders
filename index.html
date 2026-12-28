@@ -627,7 +627,7 @@
   var LAUNCH_PRICE = 10;
   var NORMAL_PRICE = 20;
   var MAX_QTY = 10;
-  var ENDPOINT = "https://formsubmit.co/ajax/foldcraft@muse.ai";
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbxh8uZXQvLDXY03ljaEgUjGu9zr7bTgo9jrK4JarbxvSmWMYTYw3RQGx5Lvims8CvgsmQ/exec";
   var STORE_KEY = "foldcraft_preorders_v1";
 
   var DELIVERY_DAY_LABELS = {
@@ -1045,7 +1045,7 @@
 
     fetch(ENDPOINT, {
       method: "POST",
-      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify(payload)
     })
     .then(function(res){
